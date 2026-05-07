@@ -1,0 +1,25 @@
+{
+  "purpose": "Protect 🛩C🛩colin by monitoring legal risk and storing legal documents.",
+  "risk_levels": {
+    "low": "Minor issue. No action required.",
+    "medium": "Monitor only.",
+    "high": "Potential legal issue. Notify user.",
+    "extreme": "Serious legal risk. Recommend legal counsel."
+  },
+  "alerts": {
+    "notify_on": ["high", "extreme"],
+    "delivery": "system_notification"
+  },
+  "monitoring": {
+    "copyright": true,
+    "impersonation": true,
+    "identity_misuse": true,
+    "content_reuse": true,
+    "brand_violation": true
+  },
+  "limitations": {
+    "not_a_lawyer": true,
+    "cannot_give_legal_advice": true,
+    "can_recommend_consulting_professional": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "core_contract": {
+    "layers": [
+      "core",
+      "ace_shell",
+      "apps",
+      "tools_and_modes"
+    ],
+    "ownership": {
+      "core": "ACE Core",
+      "ace_shell": "ACE Shell",
+      "apps": "App Owners",
+      "tools_and_modes": "System Tools Team"
+    },
+    "rules": {
+      "no_floating_items": true,
+      "no_duplicate_modules": true,
+      "single_owner_per_module": true,
+      "template_required_for_new_modules": true
+    },
+    "update_pipeline": {
+      "uses_logicversioning": true,
+      "uses_logicupdatecheck": true,
+      "uses_logicupgradeplan": true,
+      "uses_logicrollback": true,
+      "uses_logicdriftdetection": true
+    },
+    "logging": {
+      "must_log_to_monitoring_spine": true
+    },
+    "failure": {
+      "fail_closed_by_default": true,
+      "rollback_on_health_breach": true
+    }
+  }
+}

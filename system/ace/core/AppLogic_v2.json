@@ -1,0 +1,165 @@
+{
+  "AppLogic_v2": {
+    "logicinit": {
+      "description": "Boot-time logic init and wiring.",
+      "fields": {
+        "app_id": "string",
+        "section_id": "string",
+        "template_id": "string",
+        "boot_profile": "string",
+        "dependencies": ["string"]
+      }
+    },
+
+    "logicversioning": {
+      "description": "Semantic + structural version tracking.",
+      "fields": {
+        "current_version": "string",
+        "target_version": "string",
+        "version_type": "string",
+        "schema_version": "string",
+        "changelog_ref": "string"
+      }
+    },
+
+    "logicprecheck": {
+      "description": "Pre-execution checks.",
+      "fields": {
+        "identity_validated": "bool",
+        "runtime_ready": "bool",
+        "config_loaded": "bool",
+        "dependencies_resolved": "bool"
+      }
+    },
+
+    "logicupdatecheck": {
+      "description": "Check for safe updates.",
+      "fields": {
+        "updates_available": "bool",
+        "eligible_updates": [
+          {
+            "id": "string",
+            "version": "string",
+            "type": "string",
+            "requires_restart": "bool"
+          }
+        ],
+        "autoupdate_policy": "string",
+        "featureflags": {
+          "enabled": ["string"],
+          "disabled": ["string"]
+        }
+      }
+    },
+
+    "logicupgradeplan": {
+      "description": "Plan structural upgrades.",
+      "fields": {
+        "upgrade_required": "bool",
+        "upgrade_items": [
+          {
+            "component": "string",
+            "from_version": "string",
+            "to_version": "string",
+            "migration_steps_ref": "string",
+            "dependencies": ["string"]
+          }
+        ],
+        "compatibility_matrix_ref": "string",
+        "rollback_checkpoint_ref": "string",
+        "requires_approval": "bool"
+      }
+    },
+
+    "logicexecute": {
+      "description": "Primary execution path.",
+      "fields": {
+        "entrypoint": "string",
+        "modes_supported": ["string"],
+        "allowed_tools": ["string"],
+        "max_concurrency": "integer"
+      }
+    },
+
+    "logicvisibility": {
+      "description": "Visibility rules.",
+      "fields": {
+        "exposed_interfaces": ["string"],
+        "requires_auth": "bool",
+        "visibility_level": "string"
+      }
+    },
+
+    "logiclogging": {
+      "description": "Logging behavior.",
+      "fields": {
+        "log_level": "string",
+        "log_channels": ["string"],
+        "retain_days": "integer",
+        "correlation_id_strategy": "string"
+      }
+    },
+
+    "logicprotection": {
+      "description": "Protection and safety.",
+      "fields": {
+        "rate_limits": {
+          "per_minute": "integer",
+          "per_hour": "integer"
+        },
+        "safety_policies": ["string"],
+        "allowed_data_classes": ["string"],
+        "blocked_operations": ["string"]
+      }
+    },
+
+    "logicconsistency": {
+      "description": "Consistency guarantees.",
+      "fields": {
+        "consistency_mode": "string",
+        "conflict_strategy": "string",
+        "required_checks": ["string"]
+      }
+    },
+
+    "logicdriftdetection": {
+      "description": "Detect drift from laws or structure.",
+      "fields": {
+        "structure_baseline_ref": "string",
+        "naming_rules_ref": "string",
+        "law_contract_ref": "string",
+        "drift_threshold": "number",
+        "auto_remediation": "bool"
+      }
+    },
+
+    "logicrollback": {
+      "description": "Rollback behavior.",
+      "fields": {
+        "rollback_enabled": "bool",
+        "rollback_targets": [
+          {
+            "component": "string",
+            "last_stable_version": "string",
+            "checkpoint_ref": "string"
+          }
+        ],
+        "health_thresholds": {
+          "error_rate": "number",
+          "latency_ms": "integer"
+        },
+        "auto_rollback_on_breach": "bool"
+      }
+    },
+
+    "logicuniversesync": {
+      "description": "Sync with DBK/ACE universe state.",
+      "fields": {
+        "state_sync_enabled": "bool",
+        "time_sync_required": "bool",
+        "identity_sync_required": "bool",
+        "compatibility_profile": "string"
+      }
+    }
+  }
+}

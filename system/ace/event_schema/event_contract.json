@@ -1,0 +1,10 @@
+{
+  "event_id": "string",
+  "timestamp": "string",
+  "actor_id": "string",
+  "section": "string",
+  "intent": "string",
+  "payload": {},
+  "result_status": "string",
+  "escalation_path": "string"
+}
