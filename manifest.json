@@ -1,0 +1,3 @@
+{ "version": 1, "files": {
+"index.html": {"content_type": "text/plain", "content_hash": "sha256-7fa4595be4e131509080f9400e796d84a26f0e094822c2ccc36d504555e9164c"},
+"templates/index.html": {"content_type": "text/plain", "content_hash": "sha256-d32b66c3a7798c656ceca4d793d24b76d59ce0b02d89c9c930cb20a287ebcdbe"}} }
